@@ -1,0 +1,12 @@
+# Owners are emailed links to this site and often have an older copy cached.
+# HTML must always be revalidated so a returning visitor never sees a stale
+# meeting date. CSS/JS stay cacheable because the pages reference them with a
+# ?v= version string that changes whenever they are edited.
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+</IfModule>
+
+Options -Indexes
