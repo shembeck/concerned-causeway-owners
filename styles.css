@@ -227,6 +227,11 @@ a {
   color: var(--color-red-bright);
 }
 
+.nav a.nav-special,
+.mobile-nav a.nav-special {
+  color: var(--color-yellow);
+}
+
 .menu-toggle {
   display: flex;
   flex-direction: column;
@@ -1666,7 +1671,7 @@ a {
 }
 
 /* ── Annual meeting ── */
-.annual-meeting {
+.special-meeting {
   padding-top: 2.5rem;
   padding-bottom: 2.5rem;
   background: var(--color-black-soft);
@@ -1675,15 +1680,15 @@ a {
   scroll-margin-top: 5rem;
 }
 
-.annual-meeting .section-header {
+.special-meeting .section-header {
   margin-bottom: 1.5rem;
 }
 
-.annual-meeting .section-lead strong {
+.special-meeting .section-lead strong {
   color: var(--color-white);
 }
 
-.annual-meeting-card {
+.special-meeting-card {
   display: grid;
   gap: 1.5rem;
   padding: 1.5rem;
@@ -1693,30 +1698,30 @@ a {
   box-shadow: var(--shadow-glow);
 }
 
-.annual-meeting-join {
+.special-meeting-join {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 0.85rem;
 }
 
-.annual-meeting-note {
+.special-meeting-note {
   margin: 0;
   color: var(--color-text-muted);
   font-weight: 600;
 }
 
-.annual-meeting-details {
+.special-meeting-details {
   display: grid;
   gap: 1rem;
   margin: 0;
 }
 
-.annual-meeting-details div {
+.special-meeting-details div {
   margin: 0;
 }
 
-.annual-meeting-details dt {
+.special-meeting-details dt {
   margin: 0 0 0.2rem;
   font-family: var(--font-display);
   font-size: 0.75rem;
@@ -1726,7 +1731,7 @@ a {
   color: var(--color-yellow);
 }
 
-.annual-meeting-details dd {
+.special-meeting-details dd {
   margin: 0;
   font-size: 1.15rem;
   font-weight: 700;
@@ -1734,14 +1739,253 @@ a {
   letter-spacing: 0.02em;
 }
 
-.annual-meeting-details dd a {
+.special-meeting-details dd a {
   display: block;
   color: var(--color-white);
   text-decoration: none;
 }
 
-.annual-meeting-details dd a:hover {
+.special-meeting-details dd a:hover {
   color: var(--color-yellow);
+}
+
+.special-zoom-note {
+  max-width: 48rem;
+  margin: 1.25rem 0 0;
+  color: var(--color-text-muted);
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+.special-zoom-note strong {
+  color: var(--color-white);
+}
+
+/* ── What owners vote on ── */
+.ballot-grid {
+  margin-top: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .ballot-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.ballot-num {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-yellow);
+}
+
+.ballot-list {
+  margin: 0 0 1rem;
+  padding-left: 1.15rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+  line-height: 1.75;
+}
+
+.ballot-list strong {
+  color: var(--color-white);
+}
+
+/* ── Replacement slate ── */
+.slate {
+  margin-top: 2.5rem;
+}
+
+.slate-header h3 {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-white);
+}
+
+.slate-header p {
+  max-width: 48rem;
+  margin: 0 0 1.5rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.slate-grid {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .slate-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .slate-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.slate-card {
+  padding: 1.35rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
+  background: var(--color-black-card);
+}
+
+.slate-card h4 {
+  margin: 0 0 0.15rem;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--color-white);
+}
+
+.slate-location {
+  margin: 0 0 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-red-bright);
+}
+
+.slate-card p:last-child {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.97rem;
+  line-height: 1.65;
+}
+
+/* ── Documents ── */
+.documents {
+  background: var(--color-black-soft);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  scroll-margin-top: 1.25rem;
+}
+
+.doc-group-title {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-white);
+}
+
+.doc-group-title + .doc-group-note {
+  max-width: 48rem;
+  margin: 0 0 1.25rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.doc-grid {
+  display: grid;
+  gap: 0.85rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 768px) {
+  .doc-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.doc-card a {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  height: 100%;
+  padding: 1.1rem 1.25rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
+  background: var(--color-black-card);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.doc-card a:hover,
+.doc-card a:focus-visible {
+  border-color: var(--color-border-red);
+  transform: translateY(-2px);
+}
+
+.doc-card-highlight a {
+  background: rgba(225, 29, 29, 0.1);
+  border: 2px solid var(--color-red);
+}
+
+.doc-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--color-red);
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.doc-body {
+  display: block;
+}
+
+.doc-title {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--color-white);
+}
+
+.doc-desc {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.doc-desc strong {
+  color: var(--color-white);
+}
+
+.doc-meta {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-subtle);
+}
+
+.doc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2.75rem;
 }
 
 /* ── Meetings ── */
@@ -1922,6 +2166,174 @@ a {
   line-height: 1.6;
 }
 
+/* ── Long-form article pages ── */
+.article-page {
+  padding: 2rem 0 4rem;
+}
+
+.article-back {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.article-back:hover {
+  color: var(--color-yellow);
+}
+
+.article-header {
+  padding-bottom: 2rem;
+  margin-bottom: 2.25rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.article-header h1 {
+  margin: 0 0 1rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 5vw, 2.9rem);
+  line-height: 1.1;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  color: var(--color-white);
+}
+
+.article-lead {
+  margin: 0 0 1.5rem;
+  font-size: 1.12rem;
+  font-weight: 500;
+  line-height: 1.7;
+  color: var(--color-text-muted);
+}
+
+.article-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.article-page h2 {
+  margin: 2.5rem 0 0.85rem;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-white);
+}
+
+.article-page p {
+  margin: 0 0 1rem;
+  color: var(--color-text-muted);
+  line-height: 1.75;
+}
+
+.article-page > .container > ul {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+  color: var(--color-text-muted);
+  line-height: 1.75;
+}
+
+.article-page > .container > ul li + li {
+  margin-top: 0.5rem;
+}
+
+.article-page strong {
+  color: var(--color-white);
+}
+
+.article-callout,
+.article-next {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--color-red);
+  background: rgba(225, 29, 29, 0.1);
+}
+
+.article-callout h2,
+.article-next h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.25rem;
+}
+
+.article-callout ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.article-callout li + li {
+  margin-top: 0.6rem;
+}
+
+.article-next p:last-of-type {
+  margin-bottom: 1.25rem;
+}
+
+.article-flag {
+  margin: 1.5rem 0;
+  padding: 1.15rem 1.35rem;
+  border-left: 4px solid var(--color-yellow);
+  background: rgba(250, 204, 21, 0.08);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.article-flag p:last-child {
+  margin-bottom: 0;
+}
+
+.results-table {
+  width: 100%;
+  margin: 0 0 1.5rem;
+  border-collapse: collapse;
+  font-size: 0.98rem;
+}
+
+.results-table th,
+.results-table td {
+  padding: 0.7rem 0.85rem;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.results-table thead th {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-yellow);
+}
+
+.results-table tbody th {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.results-table tbody td {
+  color: var(--color-text-muted);
+}
+
+.results-table .result-elected th,
+.results-table .result-elected td {
+  color: var(--color-white);
+  font-weight: 700;
+  background: rgba(225, 29, 29, 0.12);
+}
+
+.article-page .disclaimer {
+  margin-top: 2.5rem;
+}
+
 /* ── Sticky mobile CTA ── */
 .sticky-cta {
   display: none;
@@ -1959,6 +2371,23 @@ a {
 .footer-inner p {
   margin: 0;
   font-size: 0.88rem;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
+}
+
+.footer-nav a {
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.footer-nav a:hover {
+  color: var(--color-yellow);
 }
 
 .footer-cta {
@@ -2083,7 +2512,7 @@ a {
     padding-right: 2rem;
   }
 
-  .annual-meeting-card {
+  .special-meeting-card {
     grid-template-columns: 1fr 1fr;
     align-items: center;
     padding: 2rem;
